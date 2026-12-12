@@ -1,9 +1,110 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>MY DREAM BIKE </title>
-  </head>
-  <body>bgcolor="lightblue";
-  <imag src="bullet.jpg" alt="MY DREAM BIKE class="bike-img"
-    </body>
+<head>
+  <title>Royal Enfield Rider Login</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      /* पूरी स्क्रीन पर बाइक की फोटो लगाने के लिए */
+      background-image: url("1000544360.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* फोटो के ऊपर लॉगिन कार्ड */
+    .login-card {
+      background-color: black;
+      opacity: 0.9;
+      padding: 32px;
+      border-radius: 16px;
+      width: 330px;
+      border: 2px solid gold;
+      box-shadow: 0 10px 30px black;
+      text-align: center;
+    }
+
+    h2 {
+      margin: 0 0 6px 0;
+      color: gold;
+    }
+
+    p {
+      margin: 0 0 18px 0;
+      font-size: 13px;
+      color: lightgray;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-size: 14px;
+      color: white;
+    }
+
+    .input-box {
+      width: 100%;
+      padding: 11px;
+      margin: 6px 0 15px 0;
+      border-radius: 8px;
+      border: 1px solid forestgreen;
+      background-color: black;
+      color: white;
+      box-sizing: border-box;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: crimson;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .login-btn:hover {
+      background-color: firebrick;
+    }
+
+    ul {
+      text-align: left;
+      font-size: 13px;
+      color: lightgray;
+      margin-top: 16px;
+      list-style-type: disc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <h2>Royal Rider Club</h2>
+    <p>Born to Ride • Classic Edition</p>
+
+    <form>
+      <label for="rider">Rider Name or Bike No.</label>
+      <input type="text" id="rider" class="input-box" placeholder="e.g. Parth_RE350" required>
+
+      <label for="pass">Passcode</label>
+      <input type="password" id="pass" class="input-box" placeholder="Enter secret passcode" required>
+
+      <button type="submit" class="login-btn">Kick Start &amp; Login</button>
+    </form>
+
+    <ul>
+      <li>Track highway rides</li>
+      <li>Service &amp; fuel log</li>
+    </ul>
+  </div>
+
+</body>
 </html>
